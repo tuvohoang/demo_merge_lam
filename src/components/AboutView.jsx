@@ -6,6 +6,8 @@ import {
 // chổ cần thêm mỗi thành viên 
 //import phucAvatar from '../assets/avatars/phuc.png'
 import lamAvatar from '../assets/avatars/lam.png'
+import phucAvatar from '../assets/avatars/phuc.png'
+//import lamAvatar from '../assets/avatars/lam.png'
 //import khiemAvatar from '../assets/avatars/khiem.png'
 
 function FacebookIcon({ size = 18 }) {
@@ -46,6 +48,18 @@ function GithubIcon({ size = 18 }) {
 export function AboutView() {
   const teamMembers = [
     {
+      name: 'Võ Đông Phúc',
+      mssv: '25110307',
+      role: 'Nhóm trưởng',
+      avatar: phucAvatar,
+      facebook: 'https://www.facebook.com/share/1DngFZnegh/?mibextid=wwXIfr',
+      github: 'VoDongPhuc',
+      desc: `BUG KHÔNG TỰ SINH RA, NÓ DO MÌNH VIẾT!
+Mình là Võ Đông Phúc – thành viên cầm lái của Côn Đồ Trên Con Đò. Sẵn sàng bật chế độ "chiến thần thức khuya" để cùng anh em san phẳng mọi thử thách thú vị từ nhà DSC.`,
+      tag: 'Leader',
+    },
+
+    {
       name: 'Lương Hoàng Nhất Lâm',
       mssv: '25110254',
       role: 'Thành viên còn lại',
@@ -58,6 +72,9 @@ Mình mong sau những nhiệm vụ như thế này mình có thể tiến bộ 
       tag: 'Member',
     }
   ]
+
+    
+
  /* 
   const teamMembers = [
     {
