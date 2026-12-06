@@ -5,6 +5,8 @@ import {
 } from 'lucide-react'
 // chổ cần thêm mỗi thành viên 
 //import phucAvatar from '../assets/avatars/phuc.png'
+import lamAvatar from '../assets/avatars/lam.png'
+import phucAvatar from '../assets/avatars/phuc.png'
 //import lamAvatar from '../assets/avatars/lam.png'
 import khiemAvatar from '../assets/avatars/khiem.png'
 
@@ -44,7 +46,34 @@ function GithubIcon({ size = 18 }) {
 }
 
 export function AboutView() {
-  const teamMembers = [{
+
+  const teamMembers = [
+    {
+      name: 'Võ Đông Phúc',
+      mssv: '25110307',
+      role: 'Nhóm trưởng',
+      avatar: phucAvatar,
+      facebook: 'https://www.facebook.com/share/1DngFZnegh/?mibextid=wwXIfr',
+      github: 'VoDongPhuc',
+      desc: `BUG KHÔNG TỰ SINH RA, NÓ DO MÌNH VIẾT!
+Mình là Võ Đông Phúc – thành viên cầm lái của Côn Đồ Trên Con Đò. Sẵn sàng bật chế độ "chiến thần thức khuya" để cùng anh em san phẳng mọi thử thách thú vị từ nhà DSC.`,
+      tag: 'Leader',
+    },
+
+    {
+      name: 'Lương Hoàng Nhất Lâm',
+      mssv: '25110254',
+      role: 'Thành viên còn lại',
+      avatar: lamAvatar,
+      facebook: 'https://www.facebook.com/share/18bE9Ye6MZ/?mibextid=wwXIfr',
+      github: 'lh-nhatlam',
+      desc: `System.out.println("Name : Nhất Lâm");
+System.out.println("Group : Côn Đồ Trên Con Đò");
+Mình mong sau những nhiệm vụ như thế này mình có thể tiến bộ từng chút một và có những kinh nghiệm thật thú vị cho sau này ạ, cảm ơn mọi người.`,
+      tag: 'Member',
+    },
+    
+    {
       name: 'Nguyễn Trọng Khiêm',
       mssv: '25119102',
       role: 'Thành viên',
@@ -53,7 +82,11 @@ export function AboutView() {
       github: 'nt-khiem',
       desc: `Xin chào, mình là Nguyễn Trọng Khiêm, thành viên của team Côn đồ trên con đò. Hiện tại mình mới bắt đầu tiếp cận với Git nên còn nhiều bỡ ngỡ, nhưng mình cam kết sẽ nỗ lực 500% để học hỏi và hoàn thành tốt nhất mọi nhiệm vụ được giao. Rất mong nhận được sự hỗ trợ từ cả nhóm.`,
       tag: 'Member',
-    }]
+    }
+  ]
+
+    
+
  /* 
   const teamMembers = [
     {
