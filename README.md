@@ -1,4 +1,4 @@
-# Git & GitHub Study Jam 2026 - HCM-UTE DSC
+# Git & GitHub Study Jam 2036 - HCM-UTE DSC
 
 Dự án tham gia cuộc thi thiết kế UI cho **Git & GitHub Study Jam 2026** do **HCMUTE Developer Student Club** tổ chức.
 
